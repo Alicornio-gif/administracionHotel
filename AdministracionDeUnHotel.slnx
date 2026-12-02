@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AdministracionDeUnHotel.vcxproj" Id="8180e912-ad61-42fb-bc5a-173fab2bb8c1" />
+</Solution>
